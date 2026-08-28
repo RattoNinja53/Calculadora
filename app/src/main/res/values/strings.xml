@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+
+    <string name="digite_o_primeiro_numero">Digite o primeiro número</string>
+    <string name="digite_o_segundo_numero">Digite o segundo número</string>
+
+    <string name="somar">Somar</string>
+    <string name="subtrair">Subtrair</string>
+    <string name="multiplicar">Multiplicar</string>
+    <string name="dividir">Dividir</string>
+    <string name="fatorial">Fatorial</string>
+
+    <string name="resultado">Resultado</string>
+</resources>
